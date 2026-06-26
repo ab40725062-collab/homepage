@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <meta charset='utf-8'>
+        <style>
+            h2 {
+                /* 테두리를 빨간색으로 변경 */
+                border-left: solid 5px red;
+                padding-left: 10px;
+            }
+            div {
+                width: 1140px;
+                text-align: right;
+                font-size: 20px;
+                font-weight: bold;
+            }
+            p {
+                font-size: 15px;
+                color: black;
+                text-align: center;
+            }
+            /* 여행 배경색을 연한 파란색 계열로 변경 */
+            #bg {
+                background-color: #adc8ff;
+                padding: 3px;
+                border-radius: 4px;
+            }
+            /* 요일 행 배경색을 차분한 회청색으로 변경 */
+            #day {
+                background-color: #dbe4f0;
+            }
+            /* 파란색 강조 (토요일, 특정 날짜 등) */
+            #blue {
+                color: #0055ff;
+                font-weight: bold;
+            }
+            /* 빨간색 강조 (일요일, 공휴일 등) */
+            #red {
+                color: #ff3333;
+                font-weight: bold;
+            }
+            /* 이전/다음 달의 흐린 날짜 */
+            #gray {
+                color: #b0b0b0;
+            }
+            table, th, td {
+                border: solid 1px #ccc;
+            }
+            table {
+                border-collapse: collapse;
+                margin-bottom: 20px;
+            }
+            th {
+                width: 150px;
+                padding: 6px;
+            }
+            td {
+                height: 80px;
+                padding: 5px;
+                text-align: left;
+                vertical-align: top;
+            }
+        </style>
+    </head>
+    <body>
+        <h2> 나의 6~7월 일정표 </h2>
+        <div>
+            2026 6월
+        </div>
+        <table>
+        <tr id="day">
+            <th id="red">일</th> <th>월</th> <th>화</th> <th>수</th> <th>목</th> <th>금</th> <th id="blue">토</th>
+        </tr>
+        <tr>
+            <td id="gray">31</td><td>1<p> 유일로보틱스 본사 방문수업 10시 </p></td> <td>2<p>a,b반 합반, 외부강사 특강 수업 2시간</p></td> <td id="red">3<p>9회 지방선거</p></td><td>4</td><td>5</td><td id="blue">6</td>
+        </tr>
+        <tr>
+            <td id="red">7</td><td>8</td> <td>9<p> 리눅스 보강 14시~17시 </p></td> <td>10</td><td>11</td><td>12</td><td id="blue">13</td>
+        </tr>
+        <tr>
+            <td id="red">14</td><td>15</td> <td>
